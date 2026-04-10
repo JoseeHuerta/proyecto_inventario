@@ -1,0 +1,17 @@
+# Ignorar entorno virtual
+venv/
+__pycache__/
+
+# Ignorar base de datos (porque se genera con el script)
+
+
+# Ignorar archivos de compilación (exe)
+build/
+dist/
+*.spec
+
+__pycache__/
+venv/
+*.db
+*.sqlite3
+.env
